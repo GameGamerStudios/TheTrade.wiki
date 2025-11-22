@@ -25,7 +25,7 @@ _See config.yml wiki page_
 
 ## About This Wiki
 
-This wiki is meant to be a practical resource and reference, not a marketing page.
+This wiki is meant to be a practical resource and reference.
 
 Here you’ll find:
 - Clear explanations of how TheTrade works  
@@ -34,4 +34,4 @@ Here you’ll find:
 - Information on trade logging and behavior  
 - Help with common issues and troubleshooting  
 
-Whether you're setting up the plugin or just trying to understand how trading works on your server, this wiki is here to help.
+Whether you're setting up the plugin or just trying to understand how trading works on your server, we are here to help.
